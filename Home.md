@@ -45,7 +45,7 @@ Welcome to the luajit-bnet wiki!
 <br><b>UDPStreamPort</b>(<i>TUDPStream</i> Stream)
 <br><b>Returns:</b> <i>[number]</i> The local port of a UDP socket
 <br>
-<br><b>UDPTimeouts</b>(<i>number</> Recv)
+<br><b>UDPTimeouts</b>(<i>number</i> Recv)
 <br><b>Description:</b> Sets the UDP receive timeout
 <br>
 <br><b>TCPStreamConnected</b>(<i>TTCPStream</i> Stream)
