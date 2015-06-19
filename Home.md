@@ -52,9 +52,19 @@ Welcome to the luajit-bnet wiki!
 <br><b>Returns:</b> <i>[boolean]</i> True/false if the TCP stream is connected or not
 <br>
 <br><b>OpenTCPStream</b>(<i>string</i> IP, <i>number</i> Port[, <i>number</i> LocalPort])
-<br><b>Returns:</b> <i>TTCPStream</i> Connects a TCP socket to the specified address
+<br><b>Returns:</b> <i>[TTCPStream]</i> Connects a TCP socket to the specified address
 <br>
 <br><b>CloseTCPStream</b>(<i>TTCPStream</i> Stream)
 <br><b>Description:</b> Closes a TCP socket
 <br>
+<br><b>AcceptTCPStream</b>(<i>TTCPStream</i> Stream)
+<br><b>Returns:</b> <i>[TTCPStream]</i> The socket of a TCP client that connected to a TCP server.
 <br>
+<br><b>TCPStreamIP</b>(<i>TTCPStream</i> Stream)
+<br><b>Returns:</b> <i>[number]</i> The IP address of the TCP stream
+<br>
+<br><b>TCPStreamPort</b>(<i>TTCPStream</i> Stream)
+<br><b>Returns:</b> <i>[number]</i> The port of the TCP stream
+<br>
+<br><b>TCPTimeouts</b>(<i>number</i> Read, <i>number</i> Accept)
+<br><b>Description:</b> Sets the read and accept timeout of all the TCP streams
