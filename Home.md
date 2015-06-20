@@ -30,17 +30,17 @@ Welcome to the luajit-bnet wiki!
 <br><b>Description:</b> Receives a UDP message from a UDP socket
 <br><b>Returns:</b> <i>[boolean]</i> true/false if the socket received a message
 <br>
-<br><b>SendUDPMsg</b>(<i>TUDPStream</i> Stream, <i>number</i> IP, <i>number</i> Port)
+<br><b>SendUDPMsg</b>(<i>TUDPStream</i> Stream, <i>string</i> IP, <i>number</i> Port)
 <br><b>Description:</b> Sends a UDP message to another UDP socket
 <br>
 <br><b>UDPMsgIP</b>(<i>TUDPStream</i> Stream)
-<br><b>Returns:</b> <i>[number]</i> The source IP of the received message
+<br><b>Returns:</b> <i>[string]</i> The source IP of the received message
 <br>
 <br><b>UDPMsgPort</b>(<i>TUDPStream</i> Stream)
 <br><b>Returns:</b> <i>[number]</i> The source port of the received message
 <br>
 <br><b>UDPStreamIP</b>(<i>TUDPStream</i> Stream)
-<br><b>Returns:</b> <i>[number]</i> The local IP of a UDP socket
+<br><b>Returns:</b> <i>[string]</i> The local IP of a UDP socket
 <br>
 <br><b>UDPStreamPort</b>(<i>TUDPStream</i> Stream)
 <br><b>Returns:</b> <i>[number]</i> The local port of a UDP socket
@@ -61,7 +61,7 @@ Welcome to the luajit-bnet wiki!
 <br><b>Returns:</b> <i>[TTCPStream]</i> The socket of a TCP client that connected to a TCP server.
 <br>
 <br><b>TCPStreamIP</b>(<i>TTCPStream</i> Stream)
-<br><b>Returns:</b> <i>[number]</i> The IP address of the TCP stream
+<br><b>Returns:</b> <i>[string]</i> The IP address of the TCP stream
 <br>
 <br><b>TCPStreamPort</b>(<i>TTCPStream</i> Stream)
 <br><b>Returns:</b> <i>[number]</i> The port of the TCP stream
