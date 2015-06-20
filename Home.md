@@ -23,14 +23,6 @@ Welcome to the luajit-bnet wiki!
 <br><b>CloseUDPStream</b>(<i>TUDPStream</i> Stream)
 <br><b>Description:</b> Closes a UDP stream socket
 <br>
-<br><b>RecvUDPMsg</b>(<i>TUDPStream</i> Stream)
-<br><b>Description:</b> Receives a UDP message from a UDP socket
-<br><b>Returns:</b> <i>[boolean]</i> true/false if the socket received a message
-<br>
-<br><b>SendUDPMsg</b>(<i>TUDPStream</i> Stream, <i>string</i> IP, <i>number</i> Port)
-<br><b>Description:</b> Sends a UDP message to another UDP socket
-<br><b>Returns:</b> <i>[boolean]</i> true/false if the message was sent
-<br>
 <br><b>UDPMsgIP</b>(<i>TUDPStream</i> Stream)
 <br><b>Returns:</b> <i>[string]</i> The source IP of the received message
 <br>
